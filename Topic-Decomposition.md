@@ -1,5 +1,5 @@
 ![](https://github.com/brian-anderson01/Capstone/blob/main/Docs/mindmap.png)
-
+* [Full mind map can be found here](https://app.mindmup.com/map/_free/2021/09/a68c65400f4d11ec9d85f143a2ae89eb)
 
 # Azure Active Directory
 
@@ -105,7 +105,3 @@
     * Add the webserver to the virtual LAN so it's accessible from other VMs
 * Manage Access to Web Server
     * Manage access to only be allowed to certain users and only from Azure virtual LAN.
-
-
-
-* [Link to Mind Map](https://app.mindmup.com/map/_free/2021/09/a68c65400f4d11ec9d85f143a2ae89eb)
