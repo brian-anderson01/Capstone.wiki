@@ -7,116 +7,105 @@
 
 ### Initial setup
 
-* Create the domain and do any other initial setup to get the domain up and ready to configure.
-    * Add users \
-    * Create an Admin user for administrating AD and GP. Add some normal users. \
-    * Create Groups \
+* Create the domain and do any other initial setup to get the domain up and ready to configure.   
+* Add users
+    * Create an Admin user for administrating AD and GP. Add some normal users.
+* Create Groups
+    * Create security groups with users in the domain for access control and policy enforcement.
 
-**Create security groups with users in the domain for access control and policy enforcement.
+### Research
+* Research using and implementing Azure AD. Become familiar with basic and necessary functions.
 
-* Research
+### Join computers to domain
 
-**Research using and implementing Azure AD. Become familiar with basic and necessary functions.
+* Login with Azure AD account on PC to join the domain. Test connectivity and GP if implemented.
 
-* Join computers to domain
+# File Sharing
 
-**Login with Azure AD account on PC to join the domain. Test connectivity and GP if implimented.
+* Implement file sharing and mapped drives into the organization with cloud service, either OneDrive or SharePoint.
 
-## File Sharing
+### Research OneDrive/SharePoint
 
-*Implement file sharing and mapped drives into the organization with cloud service, either OneDrive or SharePoint.
+* Research implementation of OneDrive or Sharepoint into Azure AD and group policy
 
-# Research OneDrive/SharePoint
+### Decide on one or the other
 
-Research implementation of OneDrive or Sharepoint into Azure AD and group policy
-
-# Decide on one or the other
-
-Based on research, decide which service to use as the main file sharing service for the organiztion
+* Based on research, decide which service to use as the main file sharing service for the organization
 
 # Intune
 
-Potentially take out Group Policy altogether and use intune instead. Research must be done beforehand to evaluate if this is feasible.
+* Potentially take out Group Policy altogether and use intune instead. Research must be done beforehand to evaluate if this is feasible.
 
-# Replacement for GP?
+### Replacement for GP?
 
-After just scratching the surface while researching Intune it appears that this could potentially be a complete replacement for group policy in my Azure AD environment. Intune does a lot of access control and user/computer configuration already. Intune also is more reliable than GP for actually working with computers that aren't on a traditional domain.
+* After just scratching the surface while researching Intune it appears that this could potentially be a complete replacement for group policy in my Azure AD environment. Intune does a lot of access control and user/computer configuration already. Intune also is more reliable than GP for actually working with computers that aren't on a traditional domain.
 
-# Creating mapped drives
+### Creating mapped drives
 
-Research if and how mapped drives can be made using Intune.
+* Research if and how mapped drives can be made using Intune.
 
-# Access control using Intune
+### Access control using Intune
 
-Look into access control and how to implement it to a windows system using intune and Azure AD users.
+* Look into access control and how to implement it to a windows system using intune and Azure AD users.
 
 # Group Policy
 
-Implement Group Policy into Azure Active Directory Domain
+* Implement Group Policy into Azure Active Directory Domain
 
-# Implementation into Azure AD
+### Implementation into Azure AD
 
-Research how to implement group policy into an Azure domain and what resources are needed.
+* Research how to implement group policy into an Azure domain and what resources are needed.
 
-# Mapped drives pointing to OneDrive or SharePoint
+### Mapped drives pointing to OneDrive or SharePoint
 
-Create GPOs to map drives to user's computers. Research how to map OneDrive or SharePoint directories with GP.
+* Create GPOs to map drives to user's computers. Research how to map OneDrive or SharePoint directories with GP.
 
-# Manage access to files and mapped drives
+### Manage access to files and mapped drives
 
-Manage access to folders and drives for certain users on the domain.
+* Manage access to folders and drives for certain users on the domain.
 
-# Virtualized Windows Server Core?
+### Virtualized Windows Server Core?
 
-Need to determine if a server is necessary through research.
+* Need to determine if a server is necessary through research.
 
-# Join to Azure Domain
+* Join to Azure Domain
+    * Join the server to the Azure domain so it can push GP to users and computers.
+* Install Group Policy Management
+    *Install Group Policy Role on the server so that it can be managed
 
-Join the server to the Azure domain so it can push GP to users and computers.
+# Secure Virtual Workstations
 
-# Install Group Policy Management
+### Research Azure VM deployment
 
-Install Group Policy Role on the server so that it can be managed
+* Research creating VMs in Azure. Research access control to the VMs and the virtual LAN.
 
-# Research Azure VM deployment
+### Virtual Azure LAN
 
-Research creating VMs in Azure. Research access control to the VMs and the virtual LAN.
+* Create a virtual LAN in Azure that the workstations and webserver will be on.
 
-# Virtual Azure LAN
+* Manage access to the LAN
+    * Manage access to the virtual LAN with firewall rules or other methods.
 
-Create a virtual LAN in Azure that the workstations and webserver will be on.
+### Create Virtual Machines
 
-# Create Virtual Machines
+* Create one or two Windows virtual machines for use as Secure workstations
+* Initial Configuration
+    * Spin up VMs, configure windows, configure networking in Azure.
+* Add to Virtual LAN
+    * Add the workstations to the virtual LAN so they can access the webserver.
 
-Create one or two Windows virtual machines for use as Secure workstations
+### Manage Access To VMs
 
-# Initial Configuration
+* Manage who can access the VMs using Azure
 
-Spin up VMs, configure windows, configure networking in Azure.
+### Virtual Web Server
 
-# Add to Virtual LAN
+* Create a webserver in Azure for access control testing/proof of concept.
+* Add to Virtual LAN
+    * Add the webserver to the virtual LAN so it's accessible from other VMs
+* Manage Access to Web Server
+    * Manage access to only be allowed to certain users and only from Azure virtual LAN.
 
-Add the workstations to the virtual LAN so they can access the web server.
-
-# Manage Access To VMs
-
-Manage who can access the VMs using Azure
-
-# Virtual Web Server
-
-Create a webserver in Azure for access control testing/proof of concept.
-
-# Add to Virtual LAN
-
-Add the webserver to the virtual LAN so it's accessible from other VMs
-
-# Manage Access to Web Server
-
-Manage access to only be allowed to certain users and only from Azure virtual LAN.
-
-# Manage access to the LAN
-
-Manage access to the virtual LAN with firewall rules or other methods.
 
 
 https://app.mindmup.com/map/_free/2021/09/a68c65400f4d11ec9d85f143a2ae89eb
