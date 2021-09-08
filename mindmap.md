@@ -1,4 +1,5 @@
-https://app.mindmup.com/map/_free/2021/09/a68c65400f4d11ec9d85f143a2ae89eb \
+![](https://github.com/brian-anderson01/Capstone/blob/main/Docs/mindmap.png)
+
 
 # Azure Active Directory
 
@@ -116,3 +117,6 @@ Manage access to only be allowed to certain users and only from Azure virtual LA
 # Manage access to the LAN
 
 Manage access to the virtual LAN with firewall rules or other methods.
+
+
+https://app.mindmup.com/map/_free/2021/09/a68c65400f4d11ec9d85f143a2ae89eb
