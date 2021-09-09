@@ -1,4 +1,4 @@
-![](https://github.com/brian-anderson01/Capstone/blob/main/Docs/images/mindmap.png)
+![](https://github.com/brian-anderson01/Capstone/blob/main/Docs/Images/mindmap.png)
 * [Full mind map can be found here](https://app.mindmup.com/map/_free/2021/09/a68c65400f4d11ec9d85f143a2ae89eb)
 
 # Azure Active Directory
