@@ -2,3 +2,5 @@
 
 * [Potential Topic List](https://github.com/brian-anderson01/Capstone/wiki/Potential-Topic-List)
 * [Topic Decomposition](https://github.com/brian-anderson01/Capstone/wiki/Topic-Decomposition)
+* [Design Project 1 Outline](https://github.com/brian-anderson01/Capstone/wiki/Design-Project-1-Outline)
+  * [Design Project 1 Kanban Board](https://github.com/brian-anderson01/Capstone/projects/1)
