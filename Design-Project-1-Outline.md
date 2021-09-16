@@ -7,4 +7,5 @@ The main objective of design project 1 is going to be getting a foundation set u
 * Research and try out Intune, see what it has to offer, and determine if it can do everything GP can.
 * Look into setting up shared drives with Intune and test out on the local VM.
 
-### [Kanban board can be found here](https://github.com/brian-anderson01/Capstone/projects/1)
+### [Link to kanban board](https://github.com/brian-anderson01/Capstone/projects/1)
+### [Link to milestone](https://github.com/brian-anderson01/Capstone/milestone/2)
