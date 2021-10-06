@@ -1,5 +1,5 @@
 * To start you must be signed into an admin account with access to the 365 admin panel or Azure admin portal.
-* Once signed in navigate to the Office 365 [admin portal](admin.microsoft.com)
+* Once signed in, navigate to the Office 365 [admin portal](admin.microsoft.com)
 * Click the users dropdown then choose active users
 * Near the top click Add User
 * Input information such as name and username
