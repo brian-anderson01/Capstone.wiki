@@ -5,6 +5,7 @@
 * [Design Project 1 Outline](https://github.com/brian-anderson01/Capstone/wiki/Design-Project-1-Outline)
   * [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/1)
   * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/2)
+  * Design Project 1 Documentation:
     * [Setting up Azure AD](https://github.com/brian-anderson01/Capstone/wiki/Setting-up-Azure-AD)
     * [Create new Azure AD users](https://github.com/brian-anderson01/Capstone/wiki/Create-a-new-365-Azure-AD-user)
     * [Join/log into Azure Domain from Windows computer](https://github.com/brian-anderson01/Capstone/wiki/Joining-the-Azure-Domain-on-a-PC)
