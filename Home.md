@@ -6,4 +6,4 @@
   * [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/1)
   * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/2)
     * [Setting up Azure AD](https://github.com/brian-anderson01/Capstone/wiki/Setting-up-Azure-AD)
-    * [Create New Azure AD users](https://github.com/brian-anderson01/Capstone/wiki/Create-a-new-365-Azure-AD-user)
+    * [Create new Azure AD users](https://github.com/brian-anderson01/Capstone/wiki/Create-a-new-365-Azure-AD-user)
