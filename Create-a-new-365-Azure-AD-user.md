@@ -13,3 +13,4 @@
 * Finally, click finish adding
 * The user has now been created and can be used. Depending on licensing the user now has an Outlook email as well as the Azure AD user
   * A user's Outlook mailbox may take up to an hour to be created, so that may not be available right away
+* The user will login with their username@domainname, this can be viewed from active users and was set during user creation.
