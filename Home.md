@@ -5,3 +5,4 @@
 * [Design Project 1 Outline](https://github.com/brian-anderson01/Capstone/wiki/Design-Project-1-Outline)
   * [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/1)
   * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/2)
+    * [Setting up Azure AD]()
