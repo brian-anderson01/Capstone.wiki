@@ -10,7 +10,7 @@
 * Set a strong password and continue onto setting up 2FA.
 * Once all of this is done the domain should get created and it can be accessed through the admin panel or through Azure.
 
-## Setting up Azure AD so that it can be used for authentication and other actions
+## Setting up Azure AD Domain Services so that it can be used for authentication and other actions
 * Navigate to the [Azure Portal](https://portal.azure.com/)
 * Once signed in search for "Azure AD Domain Services" and choose it from the search
 * Click "Create Azure AD Domain Service"
