@@ -8,4 +8,4 @@
   * Design Project 1 Documentation:
     * [Setting up Azure AD](https://github.com/brian-anderson01/Capstone/wiki/Setting-up-Azure-AD)
     * [Create new Azure AD users](https://github.com/brian-anderson01/Capstone/wiki/Create-a-new-365-Azure-AD-user)
-    * [Join/log into Azure Domain from Windows computer](https://github.com/brian-anderson01/Capstone/wiki/Joining-the-Azure-Domain-on-a-PC)
+    * [Joining the Azure Domain on a PC](https://github.com/brian-anderson01/Capstone/wiki/Joining-the-Azure-Domain-on-a-PC)
