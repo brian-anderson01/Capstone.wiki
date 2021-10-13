@@ -32,11 +32,11 @@
 * From the file shares menu click the one you just made
 * Now at the top click "connect"
 * Choose the drive letter and copy the script that was generated
-* Save this script as a .ps1 (powershell file) in a text editor
+* Save this script as a .ps1 (PowerShell file) in a text editor
 * Now that we have the script we can move onto deploying it.
 
 # Mapping the shared drive using Intune
-* Sign into the [Intune portal](endpoint.microsoft.com)
+* Sign into the [Intune portal](https://endpoint.microsoft.com/#home)
 * Choose devices from the left, then scripts
 * Click add and choose Windows
 * Name the script, I named it file share main
