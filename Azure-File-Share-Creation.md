@@ -27,16 +27,20 @@
 ![](https://i.imgur.com/q7O8gi3.png)
 * Now click "set up" under Azure Active Directory Domain Services
 * Next, check the box then click save
-
-
-* From the file shares menu click the one you just made
-* Now at the top click "connect"
+* Now we need to assign permissions so that users can access the new share
+* From the file share you just created, click "Access Control (AIM) on the left
+* Choose role assignments near the top then click "Add" then "Add Role Assignment"
+* From the role dropdown select "Storage File Data SMB Share Contributor
+* Search for users or groups below and add them, then click save at the bottom
+* Back at the file share overview, near the top click "connect"
 * Choose the drive letter and copy the script that was generated
 * Save this script as a .ps1 (PowerShell file) in a text editor
-* Now that we have the script we can move onto deploying it.
+* Now that we have the script we can move on to deploying it.
+* If you want to map the drive manually, run the script through PowerShell as an Azure AD user with access to the share.
 
-# Mapping the shared drive using Intune
-* Sign into the [Intune portal](https://endpoint.microsoft.com/#home)
+# Mapping the shared drive using Intune (WIP)
+
+* Sign in to the [Intune portal](https://endpoint.microsoft.com/#home)
 * Choose devices from the left, then scripts
 * Click add and choose Windows
 * Name the script, I named it file share main
