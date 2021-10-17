@@ -17,4 +17,3 @@ In Design Project 2 I will firstly be finishing the configuration and deployment
 * **Further explore Intune and device compliance**
   * Enforce updates to managed devices, so that they are patched and up-to-date, reducing vulnerabilities
   * Research and see what else Intune can do and add to milestone
-
