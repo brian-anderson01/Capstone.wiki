@@ -12,3 +12,5 @@
     * [Joining the Azure Domain on a PC](https://github.com/brian-anderson01/Capstone/wiki/Joining-the-Azure-Domain-on-a-PC)
     * [Azure File Share Creation](https://github.com/brian-anderson01/Capstone/wiki/Azure-File-Share-Creation)
 * [Design Project 2 Outline](https://github.com/brian-anderson01/Capstone/wiki/Design-Project-2-Outline)
+  * [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/3)
+  * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/3)
