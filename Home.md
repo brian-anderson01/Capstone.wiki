@@ -11,6 +11,7 @@
     * [Create new Azure AD users](https://github.com/brian-anderson01/Capstone/wiki/Create-a-new-365-Azure-AD-user)
     * [Joining the Azure Domain on a PC](https://github.com/brian-anderson01/Capstone/wiki/Joining-the-Azure-Domain-on-a-PC)
     * [Azure File Share Creation](https://github.com/brian-anderson01/Capstone/wiki/Azure-File-Share-Creation)
+&nbsp;
 * [Design Project 2 Outline](https://github.com/brian-anderson01/Capstone/wiki/Design-Project-2-Outline)
   * [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/3)
   * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/3)
