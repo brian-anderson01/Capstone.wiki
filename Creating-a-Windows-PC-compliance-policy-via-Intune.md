@@ -18,6 +18,8 @@
 * If a device is not compliant the user will be notified on the machine
 * Below is a screenshot of the user's computer after the policy was applied and they did not have encryption enabled.
 ![](https://i.imgur.com/geUM8JS.png)
+* If a device is not compliant there will be an alert on the dashboard and it will show the following when viewing devices
+![](https://i.imgur.com/ApGtFCP.png)
 * Once a device is compliant it will show in all devices that it is
 ![](https://i.imgur.com/LRz3uFp.png)
 
