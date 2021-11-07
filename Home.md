@@ -15,3 +15,4 @@
   * [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/3)
   * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/3)
   * Design Project 2 Documentation:
+    * [Creating a Windows PC compliance policy via Intune](https://github.com/brian-anderson01/Capstone/wiki/Creating-a-Windows-PC-compliance-policy-via-Intune)
