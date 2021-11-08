@@ -49,4 +49,12 @@
 
 ## Setting up the P2S VPN
 * Once the gateway has completely finished deploying head to virtual network gateways and choose your newly created gateway
-* 
+* On the left click point-to-site configuration
+* Click configure now
+* Choose an address pool for the VPN clients
+* Now input a name for the root cert then open the root certificate file you exported earlier with a text editor
+* Copy the certificate contents without the begin and end lines and paste it into the public certificate data text box
+* With that pasted in, click Save at the top and wait for it to finish saving
+* The VPN is now ready to be connected to, note that the client will need the client certificate installed or they will not be able to connect.
+
+## Connecting client to VPN
