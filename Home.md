@@ -16,3 +16,4 @@
   * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/3)
   * Design Project 2 Documentation:
     * [Creating a Windows PC compliance policy via Intune](https://github.com/brian-anderson01/Capstone/wiki/Creating-a-Windows-PC-compliance-policy-via-Intune)
+    * [Setting up and configuring Azure VPN](https://github.com/brian-anderson01/Capstone/wiki/Setting-up-and-configuring-Azure-VPN)
