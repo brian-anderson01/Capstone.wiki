@@ -57,4 +57,19 @@
 * With that pasted in, click Save at the top and wait for it to finish saving
 * The VPN is now ready to be connected to, note that the client will need the client certificate installed or they will not be able to connect.
 
-## Connecting client to VPN
+## Connecting a client to the VPN
+* While still on the Virtual Gateway page choose point-to-site configuration on the left
+* At the top click "Download VPN client"
+* Once the zip has downloaded, move it onto the client PC
+* On the client PC open the zip and choose the folder for your system architecture and run the setup
+* Once installed, on a windows system go to the bottom right and click on the network icon
+* There should now be an entry for the VPN, see screenshot below\
+![](https://i.imgur.com/Qjj85eM.png)
+* Left click on the VPN entry and it will open settings
+* Once in settings click on the VPN entry again and then click connect
+* An Azure VPN window will pop up, click connect once again\
+![](https://i.imgur.com/584fdNS.png)
+* Accept the administrator prompt and then you will be connected
+* To check the connection status click the network icon in the bottom right again and it should say connected under the VPN entry
+![](https://i.imgur.com/5I3dGgz.png)
+* With this connected the user should be able to access resources in the Azure environment such as Azure file shares and VMs (if security settings permit it)
