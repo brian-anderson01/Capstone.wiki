@@ -38,7 +38,7 @@
 * Now that we have the script we can move on to deploying it.
 * If you want to map the drive manually, run the script through PowerShell as an Azure AD user with access to the share.
 
-## Creating a private endpoint so users connected via VPN can access the file share
+## Creating a private endpoint so users connected via VPN can access the file share (Only necessary if using VPN)
 * In the Azure Portal search for storage accounts and choose the one that your file share is under
 * Once in the storage account resource, scroll down on the left to "Security + networking" and choose "Networking"
 * From here click Private endpoint connections at the top
