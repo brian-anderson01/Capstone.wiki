@@ -2,7 +2,7 @@
 * The secure environment consists of 2 VMs running on Azure, one Windows 10 VM, and one CentOS webserver. Both of these VMs are on a new virtual network named secure-net.
 Main goals of the secure environment
   * RDP access to Windows VM only from VPN subnet
-  * Only specified AAD users can RDP into the Windows VM
+  * **Only specified AAD users can RDP into the Windows VM**
   * Allow all other connections to Windows VM so that it can get updates, connect to the AAD, etc.
   * Webserver should only have SSH access from Windows VM, no root login
     * The only user allowed to SSH into the webserver is the admin, the ssh pem key should be in the admin's user directory on the Windows VM and should have only read access for the admin, no other permissions
@@ -22,4 +22,4 @@ Main goals of the secure environment
 * Click add near the top and choose role assignment
 * Scroll down and choose "Virtual Machine User Login" if the user is going to be a normal user or choose "Virtual Machine Administrator Login" for admins
 * Click next and click select members. Add the users that are allowed to RDP in then click review + assign and review + assign again
-* 
+* Users with the RDP login role should not be able to RDP into the Windows VM. Note that the user must already be logged into their Azure AD account on the local machine before RDPing into the Windows VM with their AAD account.
