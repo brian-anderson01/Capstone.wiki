@@ -18,3 +18,4 @@
     * [Creating a Windows PC compliance policy via Intune](https://github.com/brian-anderson01/Capstone/wiki/Creating-a-Windows-PC-compliance-policy-via-Intune)
     * [Setting up and configuring Azure VPN](https://github.com/brian-anderson01/Capstone/wiki/Setting-up-and-configuring-Azure-VPN)
     * [Creating and configuring an Azure VM](https://github.com/brian-anderson01/Capstone/wiki/Creating-and-configuring-an-Azure-VM)
+    * [Secure Environment Setup and Hardening](https://github.com/brian-anderson01/Capstone/wiki/Secure-Environment-Setup-and-Hardening)
