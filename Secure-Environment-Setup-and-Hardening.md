@@ -3,11 +3,11 @@
 Main goals of the secure environment
   * **RDP access to Windows VM only from VPN subnet**
   * **Only specified AAD users can RDP into the Windows VM**
-  * Allow all other connections to Windows VM so that it can get updates, connect to the AAD, etc.
-  * Webserver should only have SSH access from Windows VM, no root login
+  * **Allow all other connections to Windows VM so that it can get updates, connect to the AAD, etc.**
+  * **Webserver should only have SSH access from Windows VM, no root login**
     * The only user allowed to SSH into the webserver is the admin, the ssh pem key should be in the admin's user directory on the Windows VM and should have only read access for the admin, no other permissions
-  * Inbound port 8080 only allowed from the windows VM to the webserver (8080 will be the listening port for apache)
-  * Allow traffic out so that the server can update and get packages when needed
+  * **Inbound port 8080 only allowed from the windows VM to the webserver (8080 will be the listening port for apache)**
+  * **Allow traffic out so that the server can update and get packages when needed**
 # Setting up the Windows VM
 * First, a windows VM needs to be created, VM creation was covered in [this page](https://github.com/brian-anderson01/Capstone/wiki/Creating-and-configuring-an-Azure-VM) of the wiki. Choose a Windows 10 image and **make sure you check the box for "Login with Azure AD"**
 * Once the VM is created it should not have a public IP, RDP into it with the credentials made during the VM creation
