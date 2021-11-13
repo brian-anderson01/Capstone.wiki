@@ -33,7 +33,7 @@ Main goals of the secure environment
 * Go to the newly made security group and go to inbound security rules to setup inbound traffic
 * Note: The **Azure security groups are stateful** so no need to make corresponding outbound rules
 * Also, make sure the rules are in the correct order, the lower the number the higher priority, whatever rule meets the criteria first will be the one that is used for allowing or blocking traffic.
-* To make a new rule click add at the top set the source and source port, then the destination and the protocol. Choose deny or allow, then name the rule and click add. Below is an example of a rule allowing RDP to the windows VM from the VPN network
+* To make a new rule click add at the top set the source and source port, then the destination and the protocol. Choose deny or allow, then name the rule and click add. Below is an example of a rule allowing RDP to the windows VM from the VPN network \
 ![](https://i.imgur.com/XZmliXk.png)
 ### Apply the security group to the virtual machine
 * Once you have all of your rules in place in the security group, we need to add the Windows VM to the security group so that the rules are enforced.
