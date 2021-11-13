@@ -37,9 +37,7 @@ Main goals of the secure environment
 ![](https://i.imgur.com/XZmliXk.png)
 ### Apply the security group to the virtual machine
 * Once you have all of your rules in place in the security group, we need to add the Windows VM to the security group so that the rules are enforced.
-* Head back to the virtual machines in the Azure portal and select the VM you want to add to the security group
-* Scroll down on the left and select "networking" then click the link for the network interface
-* This will bring you to the actual NIC that the VM is using
-* From here choose "Network security group" on the left
-* Choose the network security group you would like to enforce from the dropdown. Once selected click save at the top.
-* The rules in the security group should now be enforced to and from that VM
+* While still in the security group resource, choose "Network interfaces" right under outbound security rules
+* At the top click Associate and choose the network interface for the VM you want to associate with the security group, then click Ok
+* There is also the option to set a security group to be associated with a subnet if you want to do that. Subnet association can be found right underneath the network interfaces one on the left side.
+* Once associated the security group rules will be enforced
