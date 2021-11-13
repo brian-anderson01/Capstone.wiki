@@ -42,3 +42,4 @@ Main goals of the secure environment
 * This will bring you to the actual NIC that the VM is using
 * From here choose "Network security group" on the left
 * Choose the network security group you would like to enforce from the dropdown. Once selected click save at the top.
+* The rules in the security group should now be enforced to and from that VM
