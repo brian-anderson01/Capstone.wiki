@@ -4,6 +4,7 @@
 * [Project References](https://github.com/brian-anderson01/Capstone/wiki/Project-References)
 * [Topic Decomposition](https://github.com/brian-anderson01/Capstone/wiki/Topic-Decomposition)
 * [Abstract, Problem, and Purpose](https://github.com/brian-anderson01/Capstone/wiki/Abstract,-Problem,-and-Purpose)
+* [Background and History](https://github.com/brian-anderson01/Capstone/wiki/Background-and-History)
 * [Design Project 1 Outline](https://github.com/brian-anderson01/Capstone/wiki/Design-Project-1-Outline)
   * [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/1)
   * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/2)
