@@ -1,7 +1,7 @@
 ### Overview
 The main purpose of this sprint is to get a new local AD server integrated into my existing Azure AD. Once that is done I need to test and make sure they are syncing up and working as expected. I will then look into using AD authentication with Azure file shares.
-### Objectives
-* The following are the objectives for Sprint 1. These objectives can also be found on the [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/4).
+### Tasks
+* The following are the tasks to be completed during Sprint 1. These tasks can also be found on the [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/4).
 - [x] Create new local Windows Server VM
 - [ ] Connect server to Azure AD
 - [ ] Setup Azure AD connect to sync the local server with Azure AD
