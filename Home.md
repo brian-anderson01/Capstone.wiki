@@ -25,3 +25,8 @@
     * [Creating and configuring an Azure VM](https://github.com/brian-anderson01/Capstone/wiki/Creating-and-configuring-an-Azure-VM)
     * [Secure Environment Setup and Hardening](https://github.com/brian-anderson01/Capstone/wiki/Secure-Environment-Setup-and-Hardening)
 ---
+* [Sprint 1 Outline](https://github.com/brian-anderson01/Capstone/wiki/Sprint-1-Outline)
+  * [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/4)
+  * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/4)
+  * Sprint 1 Documentation:
+    * 
