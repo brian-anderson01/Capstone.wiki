@@ -70,6 +70,6 @@
 * An Azure VPN window will pop up, click connect once again\
 ![](https://i.imgur.com/584fdNS.png)
 * Accept the administrator prompt and then you will be connected
-* To check the connection status click the network icon in the bottom right again and it should say connected under the VPN entry
+* To check the connection status click the network icon in the bottom right again and it should say connected under the VPN entry\
 ![](https://i.imgur.com/5I3dGgz.png)
 * With this connected the user should be able to access resources in the Azure environment such as Azure file shares and VMs (if security settings permit it)
