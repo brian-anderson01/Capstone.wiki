@@ -29,4 +29,4 @@
   * [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/4)
   * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/4)
   * Sprint 1 Documentation:
-    * 
+    * [Setting up Azure AD Connect](https://github.com/brian-anderson01/Capstone/wiki/Setting-up-Azure-AD-Connect)
