@@ -35,3 +35,25 @@
   * This will sync any changes that have not already been added to Azure
   * To run a full sync you can run `Start-ADSyncSyncCycle -PolicyType Inital` this isn't neccisarry to do for every sync
   * Once the sync is complete the user should show up in the Azure users page and the user shouild be able to login to the azure portal themselves. If they can then Azure AD Connect is working!
+### Configuring Azure AD Connect to join new devices to the local domain and Azure AD (hybrid join)
+* On your on-premise DC open Azure AD Connect
+* Click tasks on the left, and choose configure device options \
+![](https://i.imgur.com/bLCOo6F.png)
+* Click next and next again
+* Login with your Azure admin account
+* Now choose "Configure Hybrid Azure AD join" and click next
+  * Choose Windows 10 or later domain-joined devices, as we only have windows 10 or later computer on the domain
+  * Check the box next to your local domain forest and choose Azure Active Directory in the drop-down, then click add
+  * A pop-up will appear, log in with an **Enterprise Admin** account, the enterprise admin should appear in the list and look like the screenshot below\
+![](https://i.imgur.com/snPOLpy.png)
+  * Click next then wait for the program to load, then click configure
+  * If everything worked properly, you should see "Configuration complete"
+### Configuring SSO and Pass-through authentication
+* Open Azure AD connect on the on-premise server
+* Click tasks on the left, and choose "Change user sign-in"
+* Login as the Azure admin to proceed
+* On the next page choose "Pass-through authentication" and check the box to enable single sign-on then click next
+  * Now login with the domain admin account to enable SSO, by clicking "Enter credentials" once signed in, click next
+  * Wait for the application to check everything and click configure
+  * Once that loads, you should see "Configuration Complete" if so, SSO and pass-through authentication is now enabled
+
