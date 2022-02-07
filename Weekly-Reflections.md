@@ -9,3 +9,17 @@
 * Thoughts for next week
   * Need to get the AD server synced up with Azure AD and look into getting authentication working
   * Getting an Azure VPN set up may be necessary
+### Week 3
+* Accomplishments
+  * Setup Azure AD connect
+  * Implemented Azure/local AD seamless SSO
+  * Setup DC to sync up with Azure AD
+  * Implemented hybrid AD join for new devices (joins local ad and Azure AD)
+* Issues encountered
+  * Encountered some errors while implementing the Azure AD join, joining failed on the DC once but was resolved by using some commands to disconnect from the AAD and then letting it rejoin upon reboot. Also thought that the auto-join for new devices was not working, but I came to learn that the DC needed to sync with Azure before it would auto-join new clients.
+* SKills acquired/strengthened
+  * Learned a lot about Azure AD and Azure connect as well as SSO
+  * Learned about some of what goes on in the background of syncing up with Azure. Mainly learned this through troubleshooting errors
+* Thoughts for next week
+  * Need to implement auto-enrollment of devices into Intune, I've read this can be done with group policy, so will be aiming to get that done next week
+  * Once that is sorted out, I'm going to look into the Azure file shares. However, I may end up setting up the VPN instead as a VPN will be required to connect to the shares anyways.
