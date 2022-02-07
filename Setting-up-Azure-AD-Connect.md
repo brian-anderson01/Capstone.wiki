@@ -56,4 +56,16 @@
   * Now login with the domain admin account to enable SSO, by clicking "Enter credentials" once signed in, click next
   * Wait for the application to check everything and click configure
   * Once that loads, you should see "Configuration Complete" if so, SSO and pass-through authentication is now enabled
-
+### Implement seamless SSO
+* With everything above done, SSO should now be enabled
+* To check the status go to the Azure portal, then to Azure AD, and click Azure AD Connect on the left
+* Under user sign-in Seamless single sign-on should say enabled
+* Now back on the server, open group policy
+  * Right click on the default domain policy and go to User Configuration > Policies > Administrative Templates > Windows Components > Internet Explorer > Internet Control Panel > Security Page. Then select Site to Zone Assignment List.
+  * Enable the policy, then click "Show" next to enter assignment zones here
+  * For Value Name input `https://autologon.microsoftazuread-sso.com`
+  * For Value input `1`
+  * Next, browse to User Configuration > Policies > Administrative Templates > Windows Components > Internet Explorer > Internet Control Panel > Security Page > Intranet Zone
+  * Right-click "Allow updates to status bar via script" 
+  * Enable the policy and click ok
+  * Now you can close out of GP and SSO should be enabled
