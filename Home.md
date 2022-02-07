@@ -6,6 +6,7 @@
 * [Abstract, Problem, and Purpose](https://github.com/brian-anderson01/Capstone/wiki/Abstract,-Problem,-and-Purpose)
 * [Background and History](https://github.com/brian-anderson01/Capstone/wiki/Background-and-History)
 * [Table of Dependencies](https://github.com/brian-anderson01/Capstone/wiki/Table-of-Dependencies)
+* [Weekly Reflections](https://github.com/brian-anderson01/Capstone/wiki/Weekly-Reflections)
 ---
 * [Design Project 1 Outline](https://github.com/brian-anderson01/Capstone/wiki/Design-Project-1-Outline)
   * [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/1)
