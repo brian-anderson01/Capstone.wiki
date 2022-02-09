@@ -31,3 +31,4 @@
   * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/4)
   * Sprint 1 Documentation:
     * [Setting up Azure AD Connect](https://github.com/brian-anderson01/Capstone/wiki/Setting-up-Azure-AD-Connect)
+    * [Setting up Intune auto enrollment using Group Policy](https://github.com/brian-anderson01/Capstone/wiki/Setting-up-Intune-auto-enrollment-using-Group-Policy)
