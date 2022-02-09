@@ -56,7 +56,7 @@
   * Now login with the domain admin account to enable SSO, by clicking "Enter credentials" once signed in, click next
   * Wait for the application to check everything and click configure
   * Once that loads, you should see "Configuration Complete" if so, SSO and pass-through authentication is now enabled
-### Implement seamless SSO
+### Implementing seamless SSO
 * With everything above done, SSO should now be enabled
 * To check the status go to the Azure portal, then to Azure AD, and click Azure AD Connect on the left
 * Under user sign-in Seamless single sign-on should say enabled
