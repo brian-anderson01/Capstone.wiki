@@ -21,7 +21,8 @@
   * If you log in with an account that is not Intune licensed, the enrollment will **not** work
   * To license an account, log into the office 365 admin panel, go to active users and add an Intune license to one of the on-premise synced users
   * Once you are logged in with the account, wait 5-10 minutes for the device to enroll (the enrollment retries every 5 minutes)
-  * If the enrollment is successful, the device should show up in the endpoint manager and also show it as having MDM in Azure AD
+  * If the enrollment is successful, the device should show up in the endpoint manager and will also show the computer as having MDM in Azure AD
+* All future computers should now enroll as long as they are initially logged in with a licensed account, and have the 3 settings enabled as shown in the prerequisites section.
 
 ### Useful links for troubleshooting and setup
 https://adminscriptbank.wordpress.com/2019/09/19/intune-enrolment-error-code-0x80180018/
