@@ -8,9 +8,11 @@ The main purpose of this sprint is to get a new local AD server integrated into 
 ### Tasks
 * The following are the tasks to be completed during Sprint 1. These tasks can also be found on the [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/4).
 - [x] Create a new local Windows Server VM
-- [ ] Connect server to Azure AD
-- [ ] Setup Azure AD connect to sync the local server with Azure AD
-- [ ] Confirm that Azure AD Connect is syncing properly
+- [x] Connect server to Azure AD
+- [x] Setup Azure AD connect to sync the local server with Azure AD
+- [x] Confirm that Azure AD Connect is syncing properly
+- [x] Configure AD so that any new computers that join the domain automatically hybrid join
+- [x] Research and implement a way to automatically enroll new devices into Intune
 - [ ] Create new Azure file share(s)
 - [ ] Integrate Azure files with the server
 - [ ] Configure the Azure file share to use AD authentication
