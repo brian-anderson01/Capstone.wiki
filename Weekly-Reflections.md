@@ -28,11 +28,9 @@
   * Setup Intune automatic enrollment for new devices joined to the domain using Group Policy
   * Synced one of the Azure users to the local AD so that a local account would have an Intune license
   * Created new root and client certificates for VPN authentication
-  * Attempted to setup a VPN, however ran into issues there
+  * Attempted to set up a VPN however, ran into issues there
 * Issues encountered
-  * Intune atuo-enrollment was erroring at first and would not go through. I checked the logs and discovered that I needed to sign in as a user with an Intune license. Once I did that the issue was resolved
-  * Attempted to setup a Azure VPN, however trying to install the VPN on some clients did not succeed. I would try to install the VPN, but 
-
+  * Intune auto-enrollment was erroring at first and would not go through. I checked the logs and discovered that I needed to sign in as a user with an Intune license. Once I did that the issue was resolved
+  * Attempted to set up an Azure VPN, however trying to install the VPN on some clients did not succeed. I would try to install the VPN, but it would not install, no pop-ups or errors would show. It wouldn't work.
 * Thoughts for next week
-
-* Thoughts for next week
+  * I will be looking into the VPN issues and hopefully resolving those, then moving on to deploying the certificates automatically somehow.
