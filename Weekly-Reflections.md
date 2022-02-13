@@ -23,3 +23,16 @@
 * Thoughts for next week
   * Need to implement auto-enrollment of devices into Intune, I've read this can be done with group policy, so will be aiming to get that done next week
   * Once that is sorted out, I'm going to look into the Azure file shares. However, I may end up setting up the VPN instead as a VPN will be required to connect to the shares anyways.
+### Week 4
+* Accomplishments
+  * Setup Intune automatic enrollment for new devices joined to the domain using Group Policy
+  * Synced one of the Azure users to the local AD so that a local account would have an Intune license
+  * Created new root and client certificates for VPN authentication
+  * Attempted to setup a VPN, however ran into issues there
+* Issues encountered
+  * Intune atuo-enrollment was erroring at first and would not go through. I checked the logs and discovered that I needed to sign in as a user with an Intune license. Once I did that the issue was resolved
+  * Attempted to setup a Azure VPN, however trying to install the VPN on some clients did not succeed. I would try to install the VPN, but 
+
+* Thoughts for next week
+
+* Thoughts for next week
