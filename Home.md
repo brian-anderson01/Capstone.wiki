@@ -34,6 +34,6 @@
     * [Setting up Intune auto enrollment using Group Policy](https://github.com/brian-anderson01/Capstone/wiki/Setting-up-Intune-auto-enrollment-using-Group-Policy)
 ---
 * [Sprint 2 Outline](https://github.com/brian-anderson01/Capstone/wiki/Sprint-2-Outline)
- * [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/4)
+  * [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/4)
   * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/5)
   * Sprint 2 Documentation:
