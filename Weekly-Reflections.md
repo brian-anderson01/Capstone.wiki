@@ -34,3 +34,16 @@
   * Attempted to set up an Azure VPN, however trying to install the VPN on some clients did not succeed. I would try to install the VPN, but it would not install, no pop-ups or errors would show. It wouldn't work.
 * Thoughts for next week
   * I will be looking into the VPN issues and hopefully resolving those, then moving on to deploying the certificates automatically somehow.
+
+
+### Week 5
+* Accomplishments
+  * Created a root and client certificate for VPN authentication
+  * Created a new Azure VPN and configured it
+  * Got the VPN connected and working both on the DC and workstation
+  * Created and configured a new storage account and Azure file share
+  * Started to implement hybrid AD authentication for Azure file shares
+* Issues encountered
+  * Getting the Azure file share authentication passthrough working had some issues. I was getting a bunch of PowerShell errors that I was able to fix, but then whenever I would run the script for setup it would hang. I left it for around an hour and still, nothing had happened. Upon trying again the same happened.
+* Thoughts for next week
+  * Going to be looking into resolving the issue with the PowerShell script hanging up, and getting the passthrough authentication up and working. Once that's working I am going to get the file shares deployed and working using the hybrid authentication.
