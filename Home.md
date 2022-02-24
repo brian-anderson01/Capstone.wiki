@@ -37,4 +37,4 @@
   * [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/4)
   * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/5)
   * Sprint 2 Documentation:
-    * [Enable Hybrid AD Authentication for Azure Files]https://github.com/brian-anderson01/Capstone/wiki/Enable-Hybrid-AD-Authentication-for-Azure-Files-(WIP)
+    * [Enable Hybrid AD Authentication for Azure Files](https://github.com/brian-anderson01/Capstone/wiki/Enable-Hybrid-AD-Authentication-for-Azure-Files-(WIP))
