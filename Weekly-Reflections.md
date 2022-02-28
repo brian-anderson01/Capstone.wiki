@@ -47,3 +47,19 @@
   * Getting the Azure file share authentication passthrough working had some issues. I was getting a bunch of PowerShell errors that I was able to fix, but then whenever I would run the script for setup it would hang. I left it for around an hour and still, nothing had happened. Upon trying again the same happened.
 * Thoughts for next week
   * Going to be looking into resolving the issue with the PowerShell script hanging up, and getting the passthrough authentication up and working. Once that's working I am going to get the file shares deployed and working using the hybrid authentication.
+
+### Week 6
+* Accomplishments
+  * Enabled AD authentication for Azure Files
+  * Integrated Azure Files on the Server and Workstation
+  * Researched more into the basic Azure VPN and how it works
+    * Figured out what program actually creates the VPN connection, and leveraged that to automatically connect the VPN
+  * Setup a workaround to get the VPN to almost always be on using a [PowerShell script](https://github.com/brian-anderson01/Capstone/blob/main/vpnautomate.ps1) that I wrote
+* Issues encountered
+  * The Azure Files authentication setup script kept hanging and would not actually run. I left it running for an hour but it would not run. I eventually was able to get that fixed though
+  * Was also having issues with the AD authentication when actually mapping the drive
+    * I kept getting errors similar to last semester saying network password is incorrect or path does not exist. I was finally able to fix the issue with some DNS work and adding a route to the VPN and AD authentication is working for Azure files
+  * I attempted to use Intune to auto-connect the VPN with the script I made but it was quite slow at running it and an error occurred when it ran. The error is likely because of how it is run. I am now using task scheduler instead which actually works quite well.
+* Thoughts for next week
+  * May create a PowerShell script that will automatically create a task in task scheduler that starts the VPN on login and maps the drive. This could be then added to Intune and deployed to all Intune deployed computers
+  * I also may look into automating the deployment of the VPN certificate, however, I have to do more research before determining that.
