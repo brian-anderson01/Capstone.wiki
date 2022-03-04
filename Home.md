@@ -38,5 +38,5 @@
   * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/5)
   * Sprint 2 Documentation:
     * [Enable Hybrid AD Authentication for Azure Files](https://github.com/brian-anderson01/Capstone/wiki/Enable-Hybrid-AD-Authentication-for-Azure-Files)
-    * [Setting up Certificate Services on Windows Server (WIP)](https://github.com/brian-anderson01/Capstone/wiki/Setting-up-Certificate-Services-on-Windows-Server-(WIP))
+    * [Setting up Certificate Services and Intune Certificate Connector](https://github.com/brian-anderson01/Capstone/wiki/Setting-up-Certificate-Services-and-Intune-Certificate-Connector)
     * [Deploy an Azure VPN with Intune (WIP)](https://github.com/brian-anderson01/Capstone/wiki/Deploying-an-EAP-VPN-with-Intune-(WIP))
