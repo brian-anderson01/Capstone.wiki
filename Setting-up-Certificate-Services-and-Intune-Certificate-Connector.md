@@ -69,7 +69,8 @@
   * Input the validity period you desire, or leave it as default
   * For KSP, choose Enroll to TPM KSP if present, otherwise Software KSP
   * In Certification authority, input the fully qualified domain name (FQDN) of your CA
-  * For the CA name, input a friendly name of your choice, then input a template name of your choice below that
+  * For the CA name, input a friendly name of your choice
+  * Input the template name of the template you made on the server
   * Set the certificate type to user or device
   * Click Next
   * Set assignments, then applicability, and then create the profile
