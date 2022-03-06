@@ -49,7 +49,7 @@
   * Choose the template that you created in the previous steps and select OK
 * Next, click on Certification Authority in the top left of the window, then right-click on the DC in the list and choose properties
   * On the security tab, add the Computer account you used earlier
-  * Grant Issue and Manage Certificates and Request Certificates Allow permissions to the computer account
+  * Grant Issue and Manage Certificates and Request Certificates permissions to the computer account
 ### Creating the trusted certificate profile in Intune
 * In the Intune admin center, go to Devices -> Configuration profiles -> Create profile
 * Choose Windows 10 and later for the platform, then choose templates -> trusted certificate
