@@ -36,7 +36,7 @@
 * Sign in to Intune Endpoint Manager
 * Select Tenant administration -> Connectors and tokens -> Certificate connectors -> Add
 * Click the hyperlink in the message to download the certificate connector setup
-* Run the setup on the server **as administrator **and click install
+* Run the setup on an **Intune enrolled computer** that will be used as the connector and click install
 * Once installed, click Configure Now
   * Click next on the welcome page
   * Choose the features you would like to install, I will be using PKCS so I left the features default \
