@@ -12,3 +12,11 @@
 * If you want it to always be on, enable remember credentials
 * For Authentication method choose Certificates, then click Select a client authentication certificate
 * For the certificate, choose the cert profile you made in the prerequisite and click ok
+* Copy and paste the contents of your VPN XML file into the EAP XML text box
+* Finally, add any routes you need to be added under split tunneling
+  * Enable split tunneling then input the networks below, or import them from a CSV
+* Click next once all of that is configured
+* Add assignments for users and devices that will be using the VPN
+* Add applicability rules, or skip by clicking next
+* Finally, click create
+* To see if the profile deployed, click device or user status, and the deployment status should say success or failure. If successful, the VPN should be added to the client computer.
