@@ -11,27 +11,6 @@
   * Click next and then next again
   * Specify the validity period for the certificate and then click next
   * Click next again and then configure
-### Creating certificate templates and set up before installing the connector
-* After finishing the setup above, open cmd and run the following command:
-  * `certutil -ca.cert dc-cert.cer`
-* Next, choose AD CS in server manager and open Certification Authority
-  * Right-click Certificate Templates, and select Manage
-  * Find the User certificate template, right-click it, and choose Duplicate Template
-  * Set Certification Authority to Windows Server 2008 R2
-  * Set Certificate recipient to Windows 7 / Server 2008 R2
-  * In Request Handling, select Allow private key to be exported
-  * In the General tab, set Template display name, you will need this later
-  * In Cryptography, confirm that the Minimum key size is set to 2048
-  * In Subject Name, choose Supply in the request
-  * In Extensions, confirm that you see Encrypting File System, Secure Email, and Client Authentication **under Application Policies**.
-  * In Security, add the Computer Account for the server where you install the Certificate Connector for Microsoft Intune. Allow this account Read and Enroll permissions.
-  * Click apply and ok to create the template
-* Reopen Certification Authority and right-click on Certificate Templates on the left
-  * Choose New -> Certificate Template to Issue 
-  * Choose the template that you created in the previous steps and select OK
-* Next, click on Certification Authority in the top left of the window, then right-click on the DC in the list and choose properties
-  * On the security tab, add the Computer account you used earlier
-  * Grant Issue and Manage Certificates and Request Certificates Allow permissions to the computer account
 ### Installing the  Intune Certificate Connector
 * Sign in to Intune Endpoint Manager
 * Select Tenant administration -> Connectors and tokens -> Certificate connectors -> Add
@@ -50,6 +29,27 @@
   * Once it finishes click exit
   * In Intune on the Certificate connectors page, the server should show up \
 ![](https://i.imgur.com/Xu4PTkw.png)
+### Creating certificate templates and set up after installing the connector
+* After finishing the setup above, open cmd and run the following command:
+  * `certutil -ca.cert dc-cert.cer`
+* Next, choose AD CS in server manager and open Certification Authority
+  * Right-click Certificate Templates, and select Manage
+  * Find the User certificate template, right-click it, and choose Duplicate Template
+  * Set Certification Authority to Windows Server 2008 R2
+  * Set Certificate recipient to Windows 7 / Server 2008 R2
+  * In Request Handling, select Allow private key to be exported
+  * In the General tab, set Template display name, you will need this later
+  * In Cryptography, confirm that the Minimum key size is set to 2048
+  * In Subject Name, choose Supply in the request
+  * In Extensions, confirm that you see Encrypting File System, Secure Email, and Client Authentication **under Application Policies**.
+  * In Security, add the Computer Account for the computer where you installed the Certificate Connector. Allow this account Read and Enroll permissions.
+  * Click apply and ok to create the template
+* Reopen Certification Authority and right-click on Certificate Templates on the left
+  * Choose New -> Certificate Template to Issue 
+  * Choose the template that you created in the previous steps and select OK
+* Next, click on Certification Authority in the top left of the window, then right-click on the DC in the list and choose properties
+  * On the security tab, add the Computer account you used earlier
+  * Grant Issue and Manage Certificates and Request Certificates Allow permissions to the computer account
 ### Creating the trusted certificate profile in Intune
 * In the Intune admin center, go to Devices -> Configuration profiles -> Create profile
 * Choose Windows 10 and later for the platform, then choose templates -> trusted certificate
