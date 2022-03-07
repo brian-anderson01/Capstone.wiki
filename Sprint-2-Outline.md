@@ -8,15 +8,15 @@ The main purpose of sprint 2 is to get a VPN setup for clients so that they can 
 * Automate the deployment of Azure file shares as mapped drives via Intune with PowerShell
 * Get AD authentication working for the Azure file share access control
 ## Tasks
-- [ ] Setup a new VPN in Azure that can be configured to be always on
-- [ ] Implement the new VPN on existing VMs
-- [ ] Confirm connection works and resources on Azure are accessible
-- [ ] Using Intune and PowerShell, automate the deployment of the always-on VPN
-- [ ] Deploy any certificates that are required to connect to the VPN using Intune
-- [ ] Deploy the actual VPN via Intune
-- [ ] Confirm that it deploys automatically and works as expected
-- [ ]  Create new Azure file shares
+- [x] Setup a new VPN in Azure that can be configured to be always on
+- [x] Implement the new VPN on existing VMs
+- [x] Confirm connection works and resources on Azure are accessible
+- [x] Using Intune and PowerShell, automate the deployment of the always-on VPN
+- [x] Deploy any certificates that are required to connect to the VPN using Intune
+- [x] Deploy the actual VPN via Intune
+- [x] Confirm that it deploys automatically and works as expected
+- [x]  Create new Azure file shares
 - [ ] Integrate Azure files with the server
-- [ ] Configure the Azure file share to use AD authentication
-- [ ] Get the AD authentication working for Azure file shares, using the hybrid AD DS setup
-- [ ] Test the authentication and confirm it is working
+- [x] Configure the Azure file share to use AD authentication
+- [x] Get the AD authentication working for Azure file shares, using the hybrid AD DS setup
+- [x] Test the authentication and confirm it is working
