@@ -60,7 +60,6 @@
 * Thoughts for next week
   * May create a PowerShell script that will automatically create a task in task scheduler that starts the VPN on login and maps the drive. This could be then added to Intune and deployed to all Intune deployed computers
   * I also may look into automating the deployment of the VPN certificate, however, I have to do more research before determining that.
-
 ### Week 7
 * Accomplishments
   * Installed and configured AD CS on my domain controller. Promoted the DC as a certificate authority.
