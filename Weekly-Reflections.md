@@ -34,8 +34,6 @@
   * Attempted to set up an Azure VPN, however trying to install the VPN on some clients did not succeed. I would try to install the VPN, but it would not install, no pop-ups or errors would show. It wouldn't work.
 * Thoughts for next week
   * I will be looking into the VPN issues and hopefully resolving those, then moving on to deploying the certificates automatically somehow.
-
-
 ### Week 5
 * Accomplishments
   * Created a root and client certificate for VPN authentication
@@ -47,7 +45,6 @@
   * Getting the Azure file share authentication passthrough working had some issues. I was getting a bunch of PowerShell errors that I was able to fix, but then whenever I would run the script for setup it would hang. I left it for around an hour and still, nothing had happened. Upon trying again the same happened.
 * Thoughts for next week
   * Going to be looking into resolving the issue with the PowerShell script hanging up, and getting the passthrough authentication up and working. Once that's working I am going to get the file shares deployed and working using the hybrid authentication.
-
 ### Week 6
 * Accomplishments
   * Enabled AD authentication for Azure Files
@@ -63,3 +60,16 @@
 * Thoughts for next week
   * May create a PowerShell script that will automatically create a task in task scheduler that starts the VPN on login and maps the drive. This could be then added to Intune and deployed to all Intune deployed computers
   * I also may look into automating the deployment of the VPN certificate, however, I have to do more research before determining that.
+
+### Week 7
+* Accomplishments
+  * Installed and configured AD CS on my domain controller. Promoted the DC as a certificate authority.
+  * Joined another windows VM to the domain and enrolled it into intune with my admin account. Installed the Intune Certificate Connector on this VM to communicate with Intune for certificate deployment.
+  * Configured the certificate connector and the DC to deploy certificates to Itune, then created the configuration profile in the Intune control center. Certificates are now auto-deployed to Intune connected devices.
+  * Edited the VPN to use a new root cert, then setup VPN auto-deployment with Intune
+  * Tested the certificate and VPN auto-deploy, and confirmed everything is working
+* Issues encountered
+  * I was having some issues with getting the certificates deployed. Weird errors were showing in event viewer and I was having a hard time pinpointing the issue. I ended up finding out it was a configuration issue with the Intune pkcs profile caused by me incorrectly inputting the CA name.
+* Thoughts for next week
+  * With the start of a new sprint, I am going to look into setting up Intune Autopilot and will be researching more about Intune and adding to the sprint objectives
+
