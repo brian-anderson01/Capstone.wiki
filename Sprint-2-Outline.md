@@ -16,7 +16,7 @@ The main purpose of sprint 2 is to get a VPN setup for clients so that they can 
 - [x] Deploy the actual VPN via Intune
 - [x] Confirm that it deploys automatically and works as expected
 - [x]  Create new Azure file shares
-- [ ] Integrate Azure files with the server
+- [ ] ~~Integrate Azure files with the server~~
 - [x] Configure the Azure file share to use AD authentication
 - [x] Get the AD authentication working for Azure file shares, using the hybrid AD DS setup
 - [x] Test the authentication and confirm it is working
