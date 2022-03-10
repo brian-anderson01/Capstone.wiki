@@ -40,3 +40,8 @@
     * [Enable Hybrid AD Authentication for Azure Files](https://github.com/brian-anderson01/Capstone/wiki/Enable-Hybrid-AD-Authentication-for-Azure-Files)
     * [Setting up Certificate Services and Intune Certificate Connector](https://github.com/brian-anderson01/Capstone/wiki/Setting-up-Certificate-Services-and-Intune-Certificate-Connector)
     * [Deploy an Azure VPN with Intune](https://github.com/brian-anderson01/Capstone/wiki/Deploying-an-EAP-VPN-with-Intune)
+---
+* [Sprint 3 Outline](https://github.com/brian-anderson01/Capstone/wiki/Sprint-3-Outline)
+  * [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/4)
+  * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/6)
+  * Sprint 3 Documentation:
