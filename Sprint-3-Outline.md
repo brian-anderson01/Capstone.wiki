@@ -7,9 +7,9 @@ The main purpose of sprint 3 is to research and use Intune autopilot. Along with
 * If applicable, test autopilot on Azure VMs
 * Research what else Intune can do and add to this sprint
 ### Tasks
-- [] Research Intune Autopilot setup and deployment
-- [] Research Azure VM compatibility with hybrid domain setups
-- [] Research what else Intune can do and add to this sprint
-- [] Setup and configure autopilot to join domain, Intune enroll etc.
-- [] Test and confirm autopilot works on local computers
-- [] If possible test and confirm autopilot works on Azure VMs
+- [ ] Research Intune Autopilot setup and deployment
+- [ ] Research Azure VM compatibility with hybrid domain setups
+- [ ] Research what else Intune can do and add to this sprint
+- [ ] Setup and configure autopilot to join domain, Intune enroll etc.
+- [ ] Test and confirm autopilot works on local computers
+- [ ] If possible test and confirm autopilot works on Azure VMs
