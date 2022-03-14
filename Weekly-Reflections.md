@@ -71,4 +71,14 @@
   * I was having some issues with getting the certificates deployed. Weird errors were showing in event viewer and I was having a hard time pinpointing the issue. I ended up finding out it was a configuration issue with the Intune pkcs profile caused by me incorrectly inputting the CA name.
 * Thoughts for next week
   * With the start of a new sprint, I am going to look into setting up Intune Autopilot and will be researching more about Intune and adding to the sprint objectives
-
+### Week 8
+* Accomplishments
+  * Created new tasks and objectives for sprint 3
+  * Researched setting up Intune Autopilot
+  * Installed Intune AD connector on my AD server, however I still need to setup everything on the Intune portal
+* Issues encountered
+  * Some errors occurred while installing the Intune AD connector and the installation failed. However this was easily resolved as I forgot to run it as admin the first time.
+  * After some research it appears that setting up autopilot to join a hybrid AD environment is not possible on an Azure VM
+* Thoughts for next week
+  * Setup everything for Autopilot on the Intune side
+  * Setup automatic domain join and Intune enrollment then test the functionality
