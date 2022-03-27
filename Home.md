@@ -45,3 +45,4 @@
   * [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/4)
   * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/6)
   * Sprint 3 Documentation:
+    * [Setting up Autopilot to join Hybrid Domain](https://github.com/brian-anderson01/Capstone/wiki/Setting-up-Autopilot-to-join-Hybrid-Domain)
