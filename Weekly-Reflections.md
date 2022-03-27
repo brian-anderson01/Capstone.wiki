@@ -82,3 +82,10 @@
 * Thoughts for next week
   * Setup everything for Autopilot on the Intune side
   * Setup automatic domain join and Intune enrollment then test the functionality
+### Week 9
+* Accomplishments
+  * Setup Intune Autopilot and got everything configured on the DC as well as on Intune. Enabled hybrid domain join in autopilot as well.
+* Issues encountered
+  * Once everything was setup, I went to test Autopilot and the service itself worked as expected, however the auto-domain join doesn't work at the moment. I have been trouble shooting the issue and I believe there are some configuration changes I need to make to get this working
+* Thoughts for next week
+  * Get domain join working and test to confirm. Research other Intune functionality.
