@@ -89,3 +89,10 @@
   * Once everything was setup, I went to test Autopilot and the service itself worked as expected, however the auto-domain join doesn't work at the moment. I have been trouble shooting the issue and I believe there are some configuration changes I need to make to get this working
 * Thoughts for next week
   * Get domain join working and test to confirm. Research other Intune functionality.
+### Week 10
+* Accomplishments
+  * Got Autopilot domain join working, tested and confirmed. It works quite well now and Autopilot joins the domain and applies all Intune policies as expected which I'm quite happy with.
+* Issues encountered
+  * I spent the entire week troubleshooting the domain join issue and ended up contacting support today. I spend hours and hours searching and trying different things. Eventually, right before recording the demo I got the domain join working and showed that in the demo.
+* Thoughts for next week
+  * Now that autopilot works, I want to get the Azure files script working and I will be on track with the final sprint.
