@@ -42,3 +42,7 @@
   * Assign the profile to your desired groups/devices and click next
   * Set applicability rules, or skip by clicking next
   * Finally, click Create
+* Finally, the autopilot deployment can be tested. Install windows on a VM or computer and get to the initial setup. After selecting language, keyboard layout etc., choose setup for an orgainization, then sign into an Intune licensed user.
+* Once logged in, Autopilot should begin and you should see a screen similar to the one below:
+![](https://i.imgur.com/6ZHltiL.png)
+* One Autopilot goes through all of the steps and reboots, your device is ready to go and should already have Intune profiles enforced on the system.
