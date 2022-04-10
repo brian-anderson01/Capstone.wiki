@@ -32,5 +32,5 @@
 * On the left, click Logs and open the Resource group your log analytics workspace is in. Check the box next to Log Analytics workspace and click Apply.
 * Now to view some event logs from your machine, simply input `Event` in the Query and then click Run at the top
 * This should result in a list of windows event logs similar to the screenshot below \
-![](https://i.imgur.com/gHDqbqR.png)
+![](https://i.imgur.com/u6HzUkX.png)
 * If you were able to retrieve logs from the machine, then Azure log collection is working and you can now use azure to monitor logs on you system.
