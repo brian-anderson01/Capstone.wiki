@@ -96,3 +96,12 @@
   * I spent the entire week troubleshooting the domain join issue and ended up contacting support today. I spend hours and hours searching and trying different things. Eventually, right before recording the demo I got the domain join working and showed that in the demo.
 * Thoughts for next week
   * Now that autopilot works, I want to get the Azure files script working and I will be on track with the final sprint.
+### Week 11
+* Accomplishments
+  * Created a page covering the objectives and tasks for this sprint. Once that was setup I started to research getting Azure Log Analytics setup. After some research I managed to get the logging agent installed on the domain controller and functioning. I queried for windows event logs and was able t retrieve logs from the server from the Azure portal.
+* Issues encountered
+  * I did not encounter any issues while getting the Azure logging setup. However I did briefly look at the Azure Files script and it appears there's an error when connecting to the file share similar to what I was encountering earlier this semester. The error is quite vauge and may be more of an issue than I had initially thought.
+* Thoughts for next week
+  * Get the Azure monitoring setup for performance metrics on the server
+  * Setup some alerts for logs/metrics
+  * Look into the Azure files script more
