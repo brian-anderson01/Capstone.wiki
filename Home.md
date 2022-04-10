@@ -51,4 +51,3 @@
   * [Kanban Board](https://github.com/brian-anderson01/Capstone/projects/4)
   * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/7)
   * Sprint 4 Documentation:
-    * 
