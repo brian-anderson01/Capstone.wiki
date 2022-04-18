@@ -105,3 +105,16 @@
   * Get the Azure monitoring setup for performance metrics on the server
   * Setup some alerts for logs/metrics
   * Look into the Azure files script more
+### Week 12
+* Accomplishments
+  * Setup Azure monitoring for performance metrics on the DC
+  * Tested and confirmed that the metrics were being sent to Azure
+  * Created some Azure log search templates so that certain useful logs can easily be accessed
+  * Created alerts for memory usage as well as certain event logs
+  * Worked on troubleshooting Azure Files issue
+* Issues encountered
+  * I had no issues with the Azure logging and it was pretty straight forward to setup
+  * Azure files still will not connect on any of the workstations. I am getting the same error I was encountering last semester and eariler in this semester. The fixes I put in place to fix it during the early sprints no longer has any effect on the issue. I am still looking for solutions to resolve the issue.
+* Thoughts for next week
+  * Continue to troubleshoot Azure file share
+  * Setup Intune remote help and see if it could be useful in the real world
