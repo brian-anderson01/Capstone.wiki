@@ -34,3 +34,11 @@
 * This should result in a list of windows event logs similar to the screenshot below \
 ![](https://i.imgur.com/1TnabOK.png)
 * If you were able to retrieve logs from the machine, then Azure log collection is working and you can now use azure to monitor logs on you system.
+### Collecting metrics from your system
+* By default, metric collection is already integrated into the monitoring agent so there is nothing else to install
+* Start by going to the Azure portal and going to your existing Log Analytics workspace
+  * Next click Agents configuration and choose Windows performance counters at the top
+  * Click Add performance counter to add a metric you would like to measure
+  * I've added a screenshot below of my selections, this will collect the disk activity, available RAM, and CPU usage \
+![](https://i.imgur.com/0KQNmth.png)
+* Your device should now be sending over metrics every interval of seconds, depending on what you set the sample rate to
