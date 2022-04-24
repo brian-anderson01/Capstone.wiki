@@ -8,7 +8,9 @@ In sprint 4 I plan to look into implementing Azure Monitor and Log Analytics int
 * Research if log monitor can be deployed through Intune
 * Add to sprint tasks as necessary
 ### Task
-- [ ] Fix Azure Files script, test and confirm it's working
-- [ ] Enable Azure monitoring
-- [ ] Install log monitor on server as well as workstation
-- [ ] Research log parsing and usage and update sprint if necessary
+- [x] Fix Azure Files script, test and confirm it's working
+- [x] Enable Azure monitoring
+- [x] Install log monitor on server as well as workstation
+- [x] Research log parsing and usage and update sprint if necessary
+### Sprint Outcome
+Throughout the sprint I worked on getting logs and performance metrics sent to Azure from my domain controller. I got the monitoring agent installed on the server and setup. With that installed, I was able to collect logs and metrics. With a couple of queries that I made I can visualize the metrics and see the logs that are being set. I also made a dashboard that shows all of this information and made documentation on setting all of this up. I also spent quite a bit of time getting the Azure files mapped drive script setup and working reliably. I had multiple issue with the script and was able to eventually resolve them. I have uploaded the script to my repo. I tested the deployment through Intune and confirmed that everything was working as it should. Overall, the sprint was quite successful and I was able to get everything done that I had planned.
