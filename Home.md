@@ -52,3 +52,4 @@
   * [Milestone Tasks](https://github.com/brian-anderson01/Capstone/milestone/7)
   * Sprint 4 Documentation:
     * [Setting up Azure Monitoring Agent for log collection](https://github.com/brian-anderson01/Capstone/wiki/Setting-up-Azure-Monitoring-Agent-for-log-collection)
+    * [Searching and visualizing Azure logs](https://github.com/brian-anderson01/Capstone/wiki/Searching-and-visualizing-Azure-logs)
