@@ -118,3 +118,12 @@
 * Thoughts for next week
   * Continue to troubleshoot Azure file share
   * Setup Intune remote help and see if it could be useful in the real world
+* Accomplishments
+  * Get the Azure files drive map script working properly and reliably
+  * Found out how to visualize the performance metrics I was collecting so that they are easier to read an can be seen in a graph
+  * Created a dashboard with the event logs from the server as well as graphs showing disk usage, available memory and CPU utilization on the server.
+* Issues encountered
+  * The mapped drive script was not applying to any of the computers I assigned it to for a while. After some troubleshooting I just deleted the entry from Intune and created a new one which fixed it.
+  * I was having issues with the script as well, and after removing one of the functions that wasn't really necessary it started to work much more consistently and properly.
+* Thought for next week
+  * This was the final sprint so I just need to make a PowerPoint and demo to present.
