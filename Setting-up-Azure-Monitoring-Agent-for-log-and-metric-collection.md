@@ -39,6 +39,7 @@
 * Start by going to the Azure portal and going to your existing Log Analytics workspace
   * Next click Agents configuration and choose Windows performance counters at the top
   * Click Add performance counter to add a metric you would like to measure
+  * Set the interval rate to set how often the metrics are updated and sent to Azure and then click apply in the bottom left
   * I've added a screenshot below of my selections, this will collect the disk activity, available RAM, and CPU usage \
 ![](https://i.imgur.com/0KQNmth.png)
 * Your device should now be sending over metrics every interval of seconds, depending on what you set the sample rate to
