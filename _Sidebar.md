@@ -1,5 +1,5 @@
 ### Documentation
-* [[Setting up Azure AD]]
+[[Setting up Azure AD]]
 * [[Creating a new Azure AD user]]
 * [[Joining the Azure Domain on a PC]]
 * [[Azure File Share Creation]]
