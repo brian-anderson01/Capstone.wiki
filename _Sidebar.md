@@ -11,7 +11,7 @@
 * [[Setting up Intune auto enrollment using Group Policy]]
 * [[Enable Hybrid AD Authentication for Azure Files]]
 * [[Setting up Certificate Services and Intune Certificate Connector]]
-* [[Deploy an Azure VPN with Intune]]
+* [[Deploying an EAP VPN with Intune]]
 * [[Setting up Autopilot to join Hybrid Domain]]
 * [[Setting up Azure Monitoring Agent for log and metric collection]]
 * [[Searching and visualizing Azure logs]]
