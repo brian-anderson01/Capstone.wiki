@@ -1,6 +1,6 @@
 ### Documentation
 * [[Setting up Azure AD]]
-* [[Create new Azure AD users]]
+* [[Creating a new Azure AD user]]
 * [[Joining the Azure Domain on a PC]]
 * [[Azure File Share Creation]]
 * [[Creating a Windows PC compliance policy via Intune]]
